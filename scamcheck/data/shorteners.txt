@@ -1,0 +1,5 @@
+# Hosts that hide a link's real target. One per line.
+# These are fake example hosts. Add your own, one per line.
+short.example
+tinylink.example
+go-link.example

@@ -1,0 +1,5 @@
+Dear customer,
+
+Your invoice is attached. Open invoice.pdf.exe to see the amount due.
+
+Thank you, Accounts Team

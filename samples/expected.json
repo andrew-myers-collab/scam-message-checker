@@ -1,0 +1,14 @@
+{
+  "gift-card-grandchild.txt": ["SCM001", "SCM003", "SCM006", "SCM008"],
+  "tax-threat-callback.txt": ["SCM001", "SCM002", "SCM008", "SCM011"],
+  "parcel-fee-link.txt": ["SCM001", "SCM009"],
+  "remote-support-popup.txt": ["SCM004", "SCM005"],
+  "prize-and-fee.txt": ["SCM003", "SCM007"],
+  "fake-invoice-attachment.txt": ["SCM013", "SCM014"],
+  "reply-to-mismatch.txt": ["SCM010", "SCM012"],
+  "lunch-plan.txt": [],
+  "clinic-reminder.txt": [],
+  "library-due-date.txt": [],
+  "utility-bill-notice.txt": [],
+  "recipe.txt": []
+}

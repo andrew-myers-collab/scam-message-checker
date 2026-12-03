@@ -1,0 +1,10 @@
+From: Acme Support <help@example.com>
+Reply-To: <billing@example.net>
+Subject: Your statement is ready
+
+Hello Sam,
+
+Your monthly statement is ready. See it here: [www.example.com/statement](https://portal.example.net/login)
+
+Thanks,
+The Acme Team
