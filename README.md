@@ -1,5 +1,7 @@
 # scam-message-checker
 
+[![ci](https://github.com/andrew-myers-collab/scam-message-checker/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/scam-message-checker/actions/workflows/ci.yml)
+
 Scam texts, emails, and voicemail transcripts copy each other. They hurry the reader, ask for secrets or odd payments, and hide behind fake links. This tool reads one message on your own computer, lists the warning signs it finds with a plain explanation of each, and says what to do next. It uses fixed rules, makes no network call, and sends no data anywhere. It reports warning signs. It does not decide that a message is real or fake.
 
 ## Quick start
